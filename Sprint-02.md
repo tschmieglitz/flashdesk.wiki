@@ -1,6 +1,6 @@
-Sprint duration: 4 Days<\ br>
-Sprint deadline: 17-04-2016 20:00 UTC <\ br>
-To dos:< br>
+Sprint duration: 4 Days <br>
+Sprint deadline: 17-04-2016 20:00 UTC</br>
+<br>To dos:</br>
 - Exposee schreiben:
     - Use-Case-Diagramm (Peter)
     - Requirements-Engineering mit Story Cards (Jérome)
