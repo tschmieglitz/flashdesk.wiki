@@ -6,6 +6,7 @@ Exposee schreiben:
     - Use-Case-Diagramm (Peter)
     - Requirements-Engineering mit Story Cards (Jérome)
     - Aufgabenbeschreibung (Thomas) i.O.
+    - Stammdaten (Thomas)
     - Fahrplan in Teilschritten (Jérome)
     - Architekturbild (Verteilungsdiagramm: Jérome)
     - Technologien (Thomas)
