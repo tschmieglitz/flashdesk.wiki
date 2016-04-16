@@ -1,17 +1,19 @@
 Sprint duration: 4 Days <br>
 Sprint deadline: 17-04-2016 20:00 UTC</br>
 <br>To dos:</br>
-- Exposee schreiben:
+Exposee schreiben:
+
     - Use-Case-Diagramm (Peter)
     - Requirements-Engineering mit Story Cards (Jérome)
     - Aufgabenbeschreibung (Thomas)
     - Fahrplan in Teilschritten (Jérome)
     - Architekturbild (Verteilungsdiagramm: Jérome)
     - Technologien (Thomas)
+    - Milestoneplan (Peter)
     
 
+Sonstiges:
 
-- Sonstiges:
     - Virtueller Server mit AD (Peter)
     - AD mit Testusern bestücken (Peter)
     - Schnittstellenbetrachtung/ Machbarkeit Auslesen AD-Daten aus der WebApp heraus (Peter)
