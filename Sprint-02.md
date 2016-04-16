@@ -9,6 +9,7 @@ Exposee schreiben:
     - Stammdaten (Thomas)
     - Fahrplan in Teilschritten (Jérome)
     - Architekturbild (Verteilungsdiagramm: Jérome)
+    - Mockup (Thomas)
     - Technologien (Thomas)
     - Milestoneplan (Peter)
     
