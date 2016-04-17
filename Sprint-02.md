@@ -7,9 +7,9 @@ Exposee schreiben:
     - Requirements-Engineering mit Story Cards (Jérome)
     - Aufgabenbeschreibung (Thomas)
     - Stammdaten (Thomas)
-    - Fahrplan in Teilschritten (Jérome)
+    - Fahrplan in Teilschritten (Peter)
     - Architekturbild (Verteilungsdiagramm: Jérome)
-    - Mockup (Thomas)
+    - Mockup (Peter)
     - Technologien (Thomas)
     - Milestoneplan (Peter)
     
