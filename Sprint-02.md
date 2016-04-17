@@ -11,7 +11,6 @@ Exposee schreiben:
     - Architekturbild (Verteilungsdiagramm: Jérome)
     - Mockup (Peter)
     - Technologien (Thomas)
-    - Milestoneplan (Peter)
     
 
 Sonstiges:
