@@ -20,6 +20,6 @@ Wichtiges:
 
 
 Facts:
-    - Die Dokumentation des Projektes erfolgt im Wiki
-    - In den Issues wird nach Scrumprinzipien die Sprint- und Milestone-Planung veröffentlicht
-    - Teameigene Dokumente befinden sich auch im Wiki
+- Die Dokumentation des Projektes erfolgt im Wiki
+- In den Issues wird nach Scrumprinzipien die Sprint- und Milestone-Planung veröffentlicht
+- Teameigene Dokumente befinden sich auch im Wiki
