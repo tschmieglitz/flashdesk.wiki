@@ -17,3 +17,9 @@ Wichtiges:
 - früher Prototyp wichtig
 - ordentliches Buildmanagement wichtig
 - 20 Seiten inkl. Fotos Anforderung
+
+
+Facts:
+    - Die Dokumentation des Projektes erfolgt im Wiki
+    - In den Issues wird nach Scrumprinzipien die Sprint- und Milestone-Planung veröffentlicht
+    - Teameigene Dokumente befinden sich auch im Wiki
