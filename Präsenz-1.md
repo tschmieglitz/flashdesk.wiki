@@ -4,6 +4,7 @@ Präsenz 1
 Wichtiges:
 - Keine Super Endsoftware, sonder die Orga in der Gruppe, GitHub Orga, Codierungsaufteilung, Schnittstellenanalyse wichtiger.
 - Qualitätssicherung
+- Softwaretest
 - Nicht zu viele Werkzeuge
 - Nicht zu viel GUI
 - klein anfangen und erstmal einen Prototypen erstellen
