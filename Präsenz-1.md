@@ -8,7 +8,7 @@ Wichtiges:
 - Nicht zu viele Werkzeuge
 - Nicht zu viel GUI
 - klein anfangen und erstmal einen Prototypen erstellen
-- bsp sinatra ruby www.sinstrarb.com
+- bsp sinatra ruby www.sintrarb.com
 - Clean code developer
 - continious integration
 - www.clean-code-developer.de
