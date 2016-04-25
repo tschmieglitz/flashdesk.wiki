@@ -7,3 +7,6 @@ To do:
     - Datenbank-Schemata
     - Tabellen 
     - Testdaten
+
+--> Es wird am 25.04.2016 beschlossen, bei Java als Entwicklungssprache zu bleiben.
+
