@@ -1,3 +1,6 @@
+Sprint Duration: 6 Days
+Next Meeting: So. 01.05.2016 | 12:30 Uhr
+
 To do:
 - Evalutaion eines Wechsels der Entwicklungsumgebung
     - bei Java bebleiben
