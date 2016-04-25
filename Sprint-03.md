@@ -7,6 +7,8 @@ To do:
     - Datenbank-Schemata
     - Tabellen 
     - Testdaten
+    - Apache TomCat 7 auf NAS aufsetzen
+    - Prototyp vorbereiten
 
 --> Es wird am 25.04.2016 beschlossen, bei Java als Entwicklungssprache zu bleiben.
 
