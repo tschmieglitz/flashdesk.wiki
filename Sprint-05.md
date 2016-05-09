@@ -1,5 +1,5 @@
-Sprint Dauer:
-Nächstes Meeting:
+Sprint Dauer: 7 Tage
+Nächstes Meeting: Mo. 
 
 
 - Eventuell Logs über Login-Daten in einer Tabelle in der zentralen Datenbank
@@ -10,4 +10,4 @@ Nächstes Meeting:
 - @Jérome: index.html zuerst mit CSS anpassen
 - @Jérome: Mailkomponente und Trigger fertigstellen
 - @Thomas: Mailserver einrichten
-- @Peter: Datenbankfelder 
+- @Peter: Datenbankfelder bei Bedarf ändern und in jsp's anpassen
