@@ -1,5 +1,5 @@
-Sprint Dauer: 7 Tage
-Nächstes Meeting: Mo. 
+Sprint Dauer: 8 Tage
+Nächstes Meeting: Di. 17-05.2016
 
 
 - Eventuell Logs über Login-Daten in einer Tabelle in der zentralen Datenbank
