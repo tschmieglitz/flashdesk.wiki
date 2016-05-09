@@ -11,3 +11,4 @@ Nächstes Meeting: Di. 17-05.2016
 - @Jérome: Mailkomponente und Trigger fertigstellen
 - @Thomas: Mailserver einrichten
 - @Peter: Datenbankfelder bei Bedarf ändern und in jsp's anpassen
+- @Jérome: Sound beim Absenden des Tickets
