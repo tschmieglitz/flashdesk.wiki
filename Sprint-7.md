@@ -1,5 +1,5 @@
-Sprint Dauer:
-Nächstes Meeting:
+Sprint Dauer: 7 Tage
+Nächstes Meeting:01.06.2016
 - Datenbankdokumentation beenden
 - Status Ticket
 - Verlinkung Login nach Anmeldung - Userführung
