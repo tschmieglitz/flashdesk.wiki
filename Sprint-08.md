@@ -8,3 +8,4 @@
 * Peter: Ticket.jsp: Drilldown-Feld mit Kategorien zu Incident-Types (basierend auf html-Drilldown)
 * Alle: Coole Funktion überdenken
 * Thomas: Admin kann Status von Tickets ändern und filtern
+* Alle: Inhalt des Tickets in die Benachrichtigung
