@@ -1,5 +1,5 @@
-* Sprint Dauer: 9 tage
-* Nächstes Meeting: 27.06.2016
+* Sprint Dauer: 6 Tage
+* Nächstes Meeting: 26.06.2016
 
 ## To Do'S 
 * Jérome: CSS Anpassung show.jsp
