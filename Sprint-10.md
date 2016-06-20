@@ -7,3 +7,4 @@
 * Peter, Jérome: Live-Demo
 * Peter: Felder für User anzeigen
 * Jérome: Doku fertigen
+* Jérome: JavaScript Funktion überarbeiten
