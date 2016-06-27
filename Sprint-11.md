@@ -5,3 +5,4 @@
 * Peter, Jérome: Live-Demo
 * Jérome, Thomas: Doku finalisieren
 * Jérome: JavaScript Funktion überarbeiten
+* Jérome: User Löschen Auswirkung? On Delete Funktionalität
